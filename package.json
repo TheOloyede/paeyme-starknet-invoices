@@ -1,0 +1,7 @@
+{
+  "name": "paeyme-invoice-payments-scripts",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": { "starknet": "11.14.2" }
+}

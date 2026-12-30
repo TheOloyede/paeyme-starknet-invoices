@@ -1,0 +1,16 @@
+[package]
+name = "paeyme_invoice_payments"
+version = "0.1.0"
+edition = "2024_07"
+license = "MIT"
+description = "Pays an invoice in USDC on Starknet, straight from customer to merchant"
+
+[dependencies]
+starknet = "2.22.0"
+
+[dev-dependencies]
+cairo_test = "2.22.0"
+
+[[target.starknet-contract]]
+sierra = true
+casm = true
